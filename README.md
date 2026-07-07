@@ -39,8 +39,11 @@ For every practical, students submit:
 
 
 ## Dataset
+Run:
 
-The original dataset used for this project is **not included in this GitHub repository** because it exceeds GitHub's maximum file size limit (100 MB per file).
-
+```python
+bash
+python 00_Shared_Datasets/scripts/generate_eda_datasets.py
+```
 
 This creates raw and prepared CSV files for the lab.
